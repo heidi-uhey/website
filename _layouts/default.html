@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ page.description | default: site.description }}">
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+</head>
+<body>
+  <main>
+    {% unless page.url == "/" %}
+    <nav><a href="{{ '/' | relative_url }}">← {{ site.title }}</a></nav>
+    {% endunless %}
+    {% if page.date %}
+    <h1>{{ page.title }}</h1>
+    <p class="muted">{{ page.date | date: "%B %-d, %Y" }}</p>
+    {% endif %}
+    {{ content }}
+  </main>
+  <footer class="muted">© {{ site.time | date: "%Y" }} {{ site.title }}</footer>
+</body>
+</html>

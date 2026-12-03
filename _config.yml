@@ -1,0 +1,20 @@
+# --- Edit these ---
+title: Heidi Uhey
+description: Health sciences librarian, folklorist, and creative writer.
+email: heidi.uhey@gmail.com
+
+# Links shown on the home page (remove any you don't use)
+links:
+  - name: GitHub
+    url: https://github.com/heidi-uhey
+  - name: LinkedIn
+    url: https://www.linkedin.com/in/heidi-uhey-93254114b/
+  - name: Email
+    url: mailto:heidi.uhey@gmail.com
+
+# --- Build settings (no need to change) ---
+markdown: kramdown
+permalink: /:year/:title/
+exclude:
+  - LICENSE
+  - README.md

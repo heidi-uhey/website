@@ -1,0 +1,33 @@
+---
+layout: default
+---
+<h1>{{ site.title }}</h1>
+<p class="muted">{{ site.description }}</p>
+
+<ul class="inline">
+  {% for link in site.links %}
+  <li><a href="{{ link.url }}">{{ link.name }}</a></li>
+  {% endfor %}
+</ul>
+
+<h2>About</h2>
+<p>I'm a health sciences librarian, a folklorist, and a creative writer.</p>
+<!-- Add a few more sentences here: where you work, what you research, what you write. -->
+
+{% comment %}
+Projects: hidden for now. To show it, delete the comment tags above and below and fill in the entries.
+<h2>Projects</h2>
+<ul class="plain">
+  <li><a href="#">Project one</a><span class="muted">short note</span></li>
+  <li><a href="#">Project two</a><span class="muted">short note</span></li>
+</ul>
+{% endcomment %}
+
+{% if site.posts.size > 0 %}
+<h2>Writing</h2>
+<ul class="plain">
+  {% for post in site.posts %}
+  <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a><span class="muted">{{ post.date | date: "%b %Y" }}</span></li>
+  {% endfor %}
+</ul>
+{% endif %}
